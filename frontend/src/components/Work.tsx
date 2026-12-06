@@ -15,7 +15,7 @@ import echoBeatsImg from "../assets/echobeats.png";
 import jobBoardImg from "../assets/jobboard.png";
 import parkinsonImg from "../assets/parkinson.png";
 import quizBoardImg from "../assets/quizboard.png";
-import payrollProImg from "../assets/payrollpro.png";
+import wageStackImg from "../assets/wagestack.png";
 
 interface Project {
   id: number;
@@ -36,16 +36,16 @@ const projects: Project[] = [
   {
     id: 0,
     featured: true,
-    title: "PayrollPro",
-    tagline: "End-to-end payroll for contract-staffing teams.",
+    title: "WageStack",
+    tagline: "Payroll, billing and compliance for contract-staffing teams.",
     badge: "Real client project",
     tech: ["Python", "FastAPI", "SQLAlchemy", "SQLite", "Jinja2", "openpyxl", "Docker"],
-    image: payrollProImg,
-    description: "A payroll web app built for a staffing company that runs monthly wages for factory workers. It imports client attendance sheets, calculates wages, overtime and statutory deductions (PF, ESIC, PT), checks totals against the client's own sheet, and won't finalize while any worker is unaccounted for. It produces salary slips, invoices and bank payment files, with role-based access and an audit trail.",
-    live: "https://payrollpro-demo.onrender.com",
+    image: wageStackImg,
+    description: "A payroll, billing and compliance platform built for a contract-staffing company that runs monthly wages for factory and site workers. It imports client attendance sheets (Excel or scanned PDF), calculates wages, overtime and statutory deductions (PF, ESIC, PT, LWF), checks totals against the client's own sheet, and won't finalize while any worker is unaccounted for. It also raises GST invoices, tracks salary payments, advances and contractor settlements, and keeps a statutory compliance calendar, with role-based access and a full audit trail.",
+    live: "https://wagestack.onrender.com",
     stats: [
       { value: "5-step", label: "Month-end workflow" },
-      { value: "56", label: "Automated tests" },
+      { value: "205", label: "Automated tests" },
       { value: "₹0", label: "Variance vs client sheet" },
     ],
     note: "Private source (client work) · Read-only demo with synthetic data",
